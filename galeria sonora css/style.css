@@ -1,0 +1,408 @@
+/*COMIENZO CSS*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* TIPOGRAFIAS*/
+h1,
+h2,
+h3{
+    font-family: cursive;
+}
+
+p,
+label,
+input,
+textarea,
+button,
+td,
+th,
+a{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*BODY*/
+body{
+    background: linear-gradient(to bottom, #fff6f8, #97f1f1);
+    color: black;
+}
+
+/*HEADER*/
+header{
+    background: linear-gradient(to right, #ffb6d9, #6df3f3);
+    padding: 40px;
+    text-align: center;
+}
+
+/*TITULO PRINCIPAL*/
+header h1{
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+/*SUBTITULO*/
+
+header h2{
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/*MENU*/
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+/*LINKS*/
+nav a{
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+
+/*HOVER MENU*/
+nav a:hover{
+    background-color: #ff8fc4;
+    color: white;
+}
+
+/*SECCIONES*/
+section{
+    padding: 80px 60px;
+}
+
+
+
+
+/*INICIO*/
+#inicio{
+    background: linear-gradient(to bottom, #fff0f7, #ffe2ef);
+}
+
+
+
+/*CAJA BIENVENIDA*/
+.bienvenida{
+    background: linear-gradient(to right, #ffb6d9, #ffcce5);
+     width: 80%;
+    margin: auto;
+    padding: 50px;
+    border-radius: 40px;
+    text-align: center;
+}
+
+/*TITULO BIENVENIDA*/
+.bienvenida h2{
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+/*TEXTO BIENVENIDA*/
+.bienvenida p{
+    font-size: 24px;
+    line-height: 40px;
+}
+
+/*AUDIOS*/
+#audios{
+    background: linear-gradient(to bottom, #ffe2ef, #6fa6f8);
+    padding-bottom: 120px;
+}
+
+/*CABEZA AUDIOS*/
+.cabezaaudios{
+    background: linear-gradient(to right, #ffb6d9, #ffd6ea);
+
+    width: 80%;
+
+    margin: auto;
+
+    margin-bottom: 70px;
+
+    padding: 50px;
+
+    border-radius: 40px;
+
+    text-align: center;
+}
+
+
+
+/* TITULOS SECCIONES */
+.titulo-seccion{
+    font-size: 70px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+
+/* DESCRIPCION SECCIONES */
+.descripcion-seccion{
+    text-align: center;
+    font-size: 24px;
+    width: 90%;
+    margin: auto;
+    line-height: 40px;
+}
+
+
+
+/* CONTENEDOR AUDIOS */
+.contenedor-audios{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+
+
+/* CAJA AUDIO */
+.caja-audio{
+    background: linear-gradient(to bottom, #ff9fd0, #da2987);
+    width: 400px;
+    padding: 30px;
+    border-radius: 35px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+
+
+/* HOVER CAJAS */
+.caja-audio:hover{
+    transform: scale(1.03);
+}
+
+
+
+/* TITULOS AUDIOS */
+.caja-audio h3{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+
+
+/* TEXTO AUDIOS */
+.caja-audio p{
+    font-size: 22px;
+    margin-bottom: 25px;
+    line-height: 35px;
+}
+
+
+
+/* AUDIO */
+audio{
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+
+
+/* IMAGENES AUDIOS */
+.caja-audio img{
+    width: 100%;
+    border-radius: 25px;
+}
+
+/* VIDEOS */
+#videos{
+    background: linear-gradient(to bottom, #ffd3e7, #fff3f8);
+    margin-top: 100px;
+    padding: 80px 60px;
+}
+
+
+/*CABEZAVIDEOS*/
+
+.cabezavideos{
+    background: linear-gradient(to right, #ffb6d9, #ffd6ea);
+    width: 80%;
+    margin: auto;
+    margin-bottom: 70px;
+    padding: 50px;
+    border-radius: 40px;
+    text-align: center;
+}
+
+/* CONTENEDOR VIDEOS */
+.contenedor-videos{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+/*CAJA VIDEO*/
+.caja-video{
+    background: linear-gradient(to right, #ffb6d9, #ffcce5);
+    padding: 40px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/*TITULOS VIDEOS*/
+.caja-video h3{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+/*TEXTO VIDEOS*/
+.caja-video p{
+    font-size: 24px;
+    line-height: 40px;
+}
+
+/* VIDEO */
+.caja-video video{
+    border-radius: 25px;
+}
+
+/*TABLA*/
+#tabla{
+    background: linear-gradient(to bottom, #fff0f7, #ffdce9);
+    text-align: center;
+    padding-bottom: 120px;
+}
+
+
+
+/*TITULO TABLA*/
+#tabla h2{
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+
+/*TABLA GENERAL*/
+table{
+    margin: auto;
+    border-collapse: separate;
+    border-spacing: 10px;
+}
+
+/*ENCABEZADOS*/
+th{
+    background-color: #ff9b9b;
+    padding: 20px;
+    font-size: 22px;
+}
+
+/*CELDAS*/
+td{
+    background-color: #f7d5d5;
+    padding: 18px;
+    font-size: 20px;
+}
+
+/*ASIDE*/
+.aside-proyecto{
+    background: linear-gradient(to right, #b265e6, #e9cedb);
+    width: 80%;
+    margin: 120px auto;
+    padding: 50px;
+    border-radius: 40px;
+    text-align: center;
+}
+
+/*TITULO ASIDE*/
+.aside-proyecto h2{
+    font-size: 55px;
+    margin-bottom: 30px;
+}
+
+/*TEXTO ASIDE*/
+.aside-proyecto p{
+    font-size: 24px;
+    line-height: 40px;
+}
+
+/*FORMULARIO*/
+#formulario{
+    background: linear-gradient(to bottom, #ffdce9, #fff6f8);
+    text-align: center;
+    padding-top: 120px;
+}
+
+/*TITULO FORMULARIO*/
+#formulario h2{
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+
+/*FORM*/
+form{
+    width: 60%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/*LABELS*/
+label{
+    font-size: 25px;
+    text-align: left;
+}
+
+/*INPUTS*/
+input{
+    padding: 20px;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+}
+
+/*TEXTAREA^*/
+textarea{
+    height: 200px;
+    padding: 20px;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+    resize: none;
+}
+
+/*BOTON*/
+button{
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: #ff8fc4;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/*HOVER BOTON*/
+button:hover{
+    background-color: #ff5da8;
+}
+
+/*FOOTER*/
+footer{
+    background-color: #ffb6d9;
+    text-align: center;
+    padding: 30px;
+}
+
+/*TEXTO FOOTER*/
+footer p{
+    font-size: 22px;
+}
